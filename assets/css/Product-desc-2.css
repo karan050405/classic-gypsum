@@ -1,0 +1,450 @@
+/*******************************************************/
+/************ REMOVE GLOBAL TEXT STROKE ****************/
+/*******************************************************/
+
+/* Kill text stroke everywhere */
+* {
+  -webkit-text-stroke: 0 !important;
+
+}
+
+/* Kill grey shadow outline everywhere */
+body,
+h1, h2, h3, h4, h5, h6,
+p, span, a, li,
+.giant-text,
+.section-title h2,
+.classic-fill,
+.about-stroke {
+  text-shadow: none !important;
+  filter: none !important;
+}
+/*******************************************************/
+/******************** ## Main Header *******************/
+/*******************************************************/
+.logo{
+    width:200px;
+    height: 100px;;
+}
+
+
+.break{
+    height:10px;
+}
+
+
+/*******************************************************/
+/******************* ## project details ****************/
+/*******************************************************/
+/* ------------------------------ */
+/*  PERFECT PRODUCT LAYOUT FIX   */
+/* ------------------------------ */
+
+
+/* Center main content */
+.project-details .row.align-items-center{
+    margin:0 auto;
+    background:#ffffff;
+}
+
+
+#detailCarousel img{
+    width:100%;
+    border-radius:10px;
+}
+
+#detailCarousel h4{
+    color:#000 !important;
+    font-size:40px;
+    font-weight:650;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* ---------------- TWO COLUMN TEXT AREA ---------------- */
+
+
+
+/* Headings */
+.project-details h2{
+    color:#000 !important;
+    font-size:40px;
+    font-weight:650;
+}
+
+/* Paragraphs */
+.project-details p{
+    color:#444 !important;
+    line-height:1.7;
+}
+
+/* ---------------- KEY FEATURES ---------------- */
+
+.project-details .detail-list-text{
+    margin-top:10px;
+}
+.project-details .detail-list-text h4{
+    color: #000;
+}
+.project-details .detail-list-text li{
+    color:#000 !important;
+    font-weight:500;
+    margin-bottom:10px;
+}
+
+.project-details .detail-list-text i{
+    color:#ff1a1a !important;
+}
+
+/* ---------------- WHY CHOOSE STRIP ---------------- */
+
+.project-info{
+    width:75%;
+    margin-top:60px;
+    margin-left: 0%;
+    background:#111;
+    padding:35px;
+    border-radius:1px;
+    display:grid !important;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.project-info > div{
+    background:#2c2c2c;
+    text-align:center;
+}
+
+.project-info b{
+    color:#ffffff;
+}
+
+.project-info p{
+    color:#cccccc !important;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.project-details .buttons{
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    gap:25px;
+    margin-top:-250px;
+}
+
+.project-details .theme-btn{
+    background:#ff1a1a;
+    color:#ffffff;
+    width:220px;
+    text-align:center;
+}
+
+.project-details .light-btn{
+    background:#cccccc;
+    color:#000;
+    width:220px;
+    text-align:center;
+}
+/* Force Key Features heading to stay with its list */
+.project-details h4.my-16{
+    grid-column:2;
+}
+
+/* Force feature list to stay in same column */
+.project-details .detail-list-text{
+    grid-column:2;
+}
+/* Remove Bootstrap width restriction */
+.project-details .col-xl-8{
+    max-width:100% !important;
+    width:100% !important;
+}
+/* ===== Stable two-column layout ===== */
+.project-details .col-lg-6{
+    display:flex !important;
+    justify-content:space-between;
+    gap:80px;
+    text-align: justify;
+    width:100%;
+}
+
+/* Left content */
+.project-details .col-xl-8{
+    flex:1;
+    max-width:none !important;
+}
+
+/* Right content */
+.project-details h4.my-16,
+.project-details .detail-list-text{
+    flex:1;
+    max-width:none !important;
+}
+
+/* Make sure text uses full width */
+.project-details .col-xl-8 p{
+    max-width:none !important;
+}
+
+
+
+
+/* ================= FAQ COLOR OVERRIDES ONLY ================= */
+
+/* Section background */
+.faq-area {
+  background-color: #ffffff !important;
+}
+
+/* Headings */
+.faq-area h2,
+.faq-area .section-title h2 {
+  color: #000000 !important;
+}
+
+/* FAQ questions */
+.faq-area .accordion-button {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* Active question (opened) */
+.faq-area .accordion-button:not(.collapsed) {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* FAQ answer text */
+.faq-area .accordion-body {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* Category text (FAQ label) */
+.faq-area .category-line,
+.faq-area .section-title p {
+  color: #000000 !important;
+}
+
+/* Accordion borders (soft light grey) */
+.faq-area .accordion-item {
+  border-color: #e0e0e0 !important;
+}
+
+/* Arrow icon color (Bootstrap default uses filter) */
+.faq-area .accordion-button::after {
+  filter: brightness(0) !important;
+}
+
+/*******************************************************/
+/*********************** ## Footer *********************/
+/*******************************************************/
+
+/* ================= CLASSIC GYPSUM FIX ================= */
+
+/* CLASSIC text */
+.classic-gypsum .classic-text {
+    font-size: 120px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    color: #F31515;
+    margin: 0 18px 0 0;
+    line-height: 1;
+}
+
+/* GYPSUM text */
+.classic-gypsum .gypsum-text {
+    font-size: 120px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1;
+}
+
+/* Align logo with Address (top) */
+.classic-gypsum {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 0;
+    align-self: flex-start;
+}
+
+/* Ensure footer top row aligns properly */
+.footer-top .row.mt-32 {
+    align-items: flex-start;
+}
+
+/* ================= FOOTER BOTTOM ================= */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* KEY FIX */
+    gap: 32px;
+    padding: 64px 64px; /* reduced vertical gap */
+    position: relative;
+}
+
+/* Dark overlay */
+.footer-bottom::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: 0;
+}
+
+.footer-bottom > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Footer columns */
+.footer-widget {
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Map column */
+.map-widget {
+    width: 34%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= MAP FIX ================= */
+
+.map-widget h5 {
+    margin-bottom: 12px; /* reduce gap above map */
+}
+
+.map-box {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    flex: 1; /* stretch to match column height */
+}
+
+
+.map-box::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 36px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0),
+        rgba(0,0,0,0.6)
+    );
+    pointer-events: none;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%; /* MATCH COLUMN HEIGHT */
+    border: 0;
+    filter: grayscale(20%) contrast(1.05);
+}
+
+/* ================= SOCIAL ICONS ================= */
+
+.social-links ul {
+    display: flex;
+    gap: 16px;
+    margin: 12px 0 0;
+    padding: 0;
+}
+
+.social-links ul li {
+    list-style: none;
+}
+
+.social-links ul li a {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 12px;
+    font-size: 20px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.social-links ul li a:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ================= LISTS ================= */
+
+.links li {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.links li:last-child {
+    border-bottom: none;
+}
+
+.links li i {
+    margin-right: 10px;
+    color: rgba(255,255,255,0.4);
+    font-size: 12px;
+}
+
+/* ================= CONTACT INFO ================= */
+
+.f-c-info {
+    font-size: 12px;
+}
+
+.f-c-info a,
+.f-c-info b {
+    font-size: 12px;
+}
+
+.f-c-info p {
+    margin-bottom: 10px;
+    line-height: 1.55;
+}
+
+.f-c-info p:first-child {
+    max-width: 340px;
+}
+
+/* Call inline grid */
+.f-c-info p:nth-child(2) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 6px;
+    align-items: start;
+}
+
+.f-c-info p:nth-child(2) b {
+    white-space: nowrap;
+}
+
+.f-c-info p:nth-child(2) a:last-of-type {
+    margin-top: 4px;
+}
+
+.f-c-info a {
+    color: #ffffff;
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+.f-c-info a:hover {
+    opacity: 1;
+    color: #e53935;
+}

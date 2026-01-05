@@ -1,0 +1,231 @@
+
+/*******************************************************/
+/************ REMOVE GLOBAL TEXT STROKE ****************/
+/*******************************************************/
+
+/* Kill text stroke everywhere */
+* {
+  -webkit-text-stroke: 0 !important;
+  text-stroke: 0 !important;
+}
+
+/* Kill grey shadow outline everywhere */
+body,
+h1, h2, h3, h4, h5, h6,
+p, span, a, li,
+.giant-text,
+.section-title h2,
+.classic-fill,
+.about-stroke {
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/*******************************************************/
+/******************** ## Main Header *******************/
+/*******************************************************/
+.logo{
+    width:200px;
+    height: 100px;;
+}
+
+/***************************************************************/
+/* ================= CONTACT BANNER OVERRIDE ================= */
+/***************************************************************/
+
+
+/* White background override */
+.about-banner {
+    background: #ffffff !important;
+}
+
+/* Default text color black */
+.about-banner p,
+.about-banner .giant-text,
+.about-banner .giant-text-2 {
+    color: #000000 !important;
+}
+
+/* Keep "Get in" / category line red like About section */
+.about-banner .category-line {
+    background: #F31515 !important;
+}
+.about-banner .color-red {
+    color: #F31515 !important;
+    
+}
+/* Small description text */
+.about-banner p.mt-16 {
+    color: #000000 !important;
+}
+
+
+
+/* Image blend fix (if image looks dull on white) */
+.about-banner .image-right img {
+    filter: none;
+}
+
+
+
+/* ================= OUR BRANCH ================= */
+
+.our-branch-section {
+  background: #000;
+  color: #fff;
+}
+
+
+/* Neon outline title */
+.our-branch-title {
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #e60000;
+  text-transform: uppercase;
+}
+
+/* Address cards */
+.branch-card {
+  position: relative;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,0,0,0.4);
+  border-radius: 12px;
+  padding: 18px 56px 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.25);
+}
+
+.branch-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Location icon */
+.location-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: #ff2b2b;
+}
+
+/* Branch image */
+.branch-image {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+/* Find us text */
+.find-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.find-desc {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Map */
+.map-wrapper {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 280px;
+  border: 0;
+  filter: grayscale(30%) contrast(1.1);
+}
+/* ===== GLASS CONTACT SECTION ===== */
+
+.glass-contact-wrap {
+  position: relative;
+  padding: 120px 0;
+  background: url(assets/images/contact/Form-back.jpg) center / cover no-repeat;
+}
+
+.glass-title {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Glass Form */
+.glass-form-box {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+.glass-form-box input,
+.glass-form-box textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 12px 0;
+  margin-bottom: 26px;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.glass-form-box textarea {
+  height: 90px;
+  resize: none;
+}
+
+.glass-form-box input::placeholder,
+.glass-form-box textarea::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Button */
+.glass-cta-btn {
+  width: 100%;
+  background: #ff1a1a;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.glass-cta-btn:hover {
+  background: #e60000;
+  transform: translateY(-2px);
+}
+
+/* Image */
+.glass-image-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.glass-image-box img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .glass-title {
+    font-size: 34px;
+  }
+}
